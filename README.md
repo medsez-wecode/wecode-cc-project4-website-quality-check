@@ -2,8 +2,6 @@
 
 > WeCode Coding Club Project 4 · Testing and accessibility
 
-**Status: idea.** The team has not started yet. This page explains the idea. We will decide the details together.
-
 ## The idea
 
 We test a real website like professional testers: [wecodeplatform.com](https://wecodeplatform.com/), the website of WeCode. It has three languages (English, Finnish and Turkish), an events page and three forms.
